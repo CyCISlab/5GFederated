@@ -1,0 +1,5 @@
+model,seed,checkpoint,source_ap
+budget150_weighted,11,25,0.9841751786267601
+budget150_weighted,11,50,0.9848210277197514
+budget150_weighted,11,75,0.9849219894108745
+budget150_weighted,11,80,0.9848428496502938

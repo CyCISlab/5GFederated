@@ -1,0 +1,13 @@
+model,seed,checkpoint,source_ap
+momentum_more_local,11,25,0.9813628547945147
+momentum_more_local,11,50,0.9835018041071873
+momentum_more_local,11,75,0.9843676407177985
+momentum_more_local,11,100,0.9847602827539542
+momentum_more_local,22,25,0.981989373101305
+momentum_more_local,22,50,0.9835521740387299
+momentum_more_local,22,75,0.984382476557387
+momentum_more_local,22,100,0.9850841904484444
+momentum_more_local,33,25,0.9815923894779068
+momentum_more_local,33,50,0.9829247538828728
+momentum_more_local,33,75,0.9836387992842016
+momentum_more_local,33,100,0.984177025847935

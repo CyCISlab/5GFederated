@@ -1,0 +1,26 @@
+site,sectors,missing_site_intervals,status,train,validation,test
+Site 107,3,0,included,941,285,381
+Site 109,3,0,included,941,285,381
+Site 126,3,0,included,941,285,381
+Site 135,2,1728,missing valid windows in at least one split,0,0,0
+Site 138,3,0,included,941,285,381
+Site 15,3,0,included,941,285,381
+Site 159,3,0,included,941,285,381
+Site 17,3,0,included,941,285,381
+Site 172,3,0,included,941,285,381
+Site 182,3,0,included,941,285,381
+Site 196,3,0,included,941,285,381
+Site 199,3,0,included,941,285,381
+Site 2,3,0,included,941,285,381
+Site 214,3,0,included,941,285,381
+Site 241,3,0,included,941,285,381
+Site 258,3,0,included,941,285,381
+Site 268,3,0,included,941,285,381
+Site 29,3,0,included,941,285,381
+Site 36,3,0,included,941,285,381
+Site 5,4,0,included,941,285,381
+Site 63,3,0,included,941,285,381
+Site 75,3,0,included,941,285,381
+Site 89,3,1,included,941,285,363
+Site 91,3,0,included,941,285,381
+Site 97,3,0,included,941,285,381

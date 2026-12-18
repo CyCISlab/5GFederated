@@ -1,0 +1,36 @@
+{
+  "dataset_sha256": "7bc609a3f990406ba0a6c7af4294e0615b6b28a38e7b9afd3bb7b76215e65d83",
+  "split_bounds": [
+    0,
+    10342,
+    13835,
+    17280
+  ],
+  "lookback_purge_ticks": 96,
+  "counts": {
+    "train": {
+      "rows": 768450,
+      "positive": 595275,
+      "first_tick": 96,
+      "last_tick": 10341
+    },
+    "validation": {
+      "rows": 254775,
+      "positive": 191625,
+      "first_tick": 10438,
+      "last_tick": 13834
+    },
+    "test": {
+      "rows": 251175,
+      "positive": 201075,
+      "first_tick": 13931,
+      "last_tick": 17279
+    }
+  },
+  "clients": 5,
+  "epochs_or_rounds": 25,
+  "seed": 11,
+  "numpy": "2.4.2",
+  "pandas": "2.3.3",
+  "xgboost": "3.4.1"
+}

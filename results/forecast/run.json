@@ -1,0 +1,27 @@
+{
+  "source": "https://doi.org/10.5281/zenodo.17815388",
+  "member": "Dataset_01/Baseband_02/Dataset_01_NR_1800.csv",
+  "archive_md5": "cba4e8c2887c0d9382c6a63736fe5ad5",
+  "target_unit": "MB",
+  "epochs": 25,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "tensorflow": "2.20.0",
+  "numpy": "2.4.2",
+  "pandas": "2.3.3",
+  "train_start_utc": "2023-10-07 00:00:00+00:00",
+  "validation_start_utc": "2023-10-18 00:00:00+00:00",
+  "test_start_utc": "2023-10-21 00:00:00+00:00",
+  "end_exclusive_utc": "2023-10-25 00:00:00+00:00",
+  "lookback_steps": 16,
+  "batch": 128,
+  "sites": 24,
+  "windows": {
+    "train": 22584,
+    "validation": 6840,
+    "test": 9126
+  }
+}

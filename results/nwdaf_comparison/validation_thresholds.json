@@ -1,0 +1,13 @@
+{
+  "all_anomaly": 0.5,
+  "pooled_XGBoost": 0.7644442915916443,
+  "pooled_random_forest": 0.7242909669876099,
+  "weighted_XGBoost_common_features": 0.4955959618091583,
+  "Sevgican_style_XGBoost": 0.4862454831600189,
+  "local_logistic": 0.8288953304290771,
+  "pooled_logistic": 0.8297494649887085,
+  "FedAvg_logistic": 0.8278283476829529,
+  "local_MLP": 0.7575207352638245,
+  "pooled_MLP": 0.7164068818092346,
+  "FedAvg_MLP": 0.761360764503479
+}

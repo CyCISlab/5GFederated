@@ -1,0 +1,19 @@
+{
+  "strength": 1.5,
+  "aggregation": "uniform",
+  "seed": 11,
+  "clients": 100,
+  "rounds": 80,
+  "local_epochs": 10,
+  "source_rows": 150000,
+  "source_attacks": 96000,
+  "feature_widths": [
+    231,
+    64,
+    32,
+    1
+  ],
+  "checkpoint": 80,
+  "threshold": 0.5,
+  "tensorflow": "2.20.0"
+}

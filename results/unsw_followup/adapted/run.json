@@ -1,0 +1,40 @@
+{
+  "train": {
+    "rows": 130000,
+    "positive": 78000,
+    "unique_predictor_groups": 82610
+  },
+  "source_validation": {
+    "rows": 4000,
+    "positive": 2400,
+    "unique_predictor_groups": 4000
+  },
+  "target_calibration": {
+    "rows": 8000,
+    "positive": 4800,
+    "unique_predictor_groups": 8000
+  },
+  "holdout": {
+    "rows": 12000,
+    "positive": 7200,
+    "unique_predictor_groups": 12000
+  },
+  "model": "adapted",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "target_adaptation_labels": 6000,
+  "target_threshold_calibration_labels": 2000,
+  "additional_adaptation_rounds": 100,
+  "library_version": "2.20.0",
+  "widths": [
+    230,
+    48,
+    24,
+    1
+  ],
+  "clients": 100,
+  "source_rounds": 150
+}

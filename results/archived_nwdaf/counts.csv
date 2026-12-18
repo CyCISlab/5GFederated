@@ -1,0 +1,3 @@
+model,tn,fp,fn,tp
+Logistic regression,0,58313,0,200887
+XGBoost,44504,13809,2121,198766

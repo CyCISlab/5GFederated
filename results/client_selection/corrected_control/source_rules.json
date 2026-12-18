@@ -1,0 +1,44 @@
+{
+  "uniform_benign_control": {
+    "threshold_0.5": {
+      "global_threshold": 0.5,
+      "by_protocol": {}
+    },
+    "protocol_3pct": {
+      "global_threshold": 0.7201522588729858,
+      "by_protocol": {
+        "tcp": 0.7596240639686584,
+        "udp": 0.7028162479400635
+      }
+    },
+    "global_3pct": {
+      "global_threshold": 0.7201522588729858,
+      "by_protocol": {}
+    },
+    "global_2pct": {
+      "global_threshold": 0.8412099480628967,
+      "by_protocol": {}
+    }
+  },
+  "hard_benign_control": {
+    "threshold_0.5": {
+      "global_threshold": 0.5,
+      "by_protocol": {}
+    },
+    "protocol_3pct": {
+      "global_threshold": 0.6393968462944031,
+      "by_protocol": {
+        "tcp": 0.6839557886123657,
+        "udp": 0.553174614906311
+      }
+    },
+    "global_3pct": {
+      "global_threshold": 0.6393968462944031,
+      "by_protocol": {}
+    },
+    "global_2pct": {
+      "global_threshold": 0.7250887751579285,
+      "by_protocol": {}
+    }
+  }
+}

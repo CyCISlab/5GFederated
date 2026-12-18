@@ -1,0 +1,31 @@
+{
+  "train": {
+    "rows": 150000,
+    "positive": 96000,
+    "unique_predictor_groups": 89518
+  },
+  "source_validation": {
+    "rows": 4000,
+    "positive": 2400,
+    "unique_predictor_groups": 4000
+  },
+  "holdout": {
+    "rows": 12000,
+    "positive": 7200,
+    "unique_predictor_groups": 12000
+  },
+  "original_holdout": {
+    "rows": 10000,
+    "positive": 6000,
+    "unique_predictor_groups": 8377
+  },
+  "model": "budget150",
+  "numpy": "2.4.2",
+  "pandas": "2.3.3",
+  "clients": 100,
+  "source_rounds": 80,
+  "seeds": [
+    11
+  ],
+  "local_epochs": 10
+}

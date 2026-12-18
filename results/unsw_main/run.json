@@ -1,0 +1,20 @@
+{
+  "raw_predictors": 42,
+  "encoded_predictors": 194,
+  "train_rows": 130000,
+  "test_rows": 10000,
+  "train_positive": 78000,
+  "test_positive": 6000,
+  "train_sha256": "afab90b86a0383f249d263e32e21795e33cdfeb906e834f55e7f1ea0fb592dbe",
+  "test_sha256": "e4d5f673a05f2e4b93233dcb57318a15016261fc76d4547767648485703d9930",
+  "clients": 100,
+  "rounds": 150,
+  "local_epochs": 1,
+  "batch_size": 100,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "tensorflow": "2.20.0"
+}
